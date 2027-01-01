@@ -1,0 +1,141 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #141e30, #243b55);
+  padding: 20px;
+}
+
+.calculator {
+  width: 100%;
+  max-width: 480px;
+  background: #1e293b;
+  padding: 22px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.header h2 {
+  color: white;
+  font-size: 20px;
+}
+
+.mode {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 9px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.screen {
+  background: #0f172a;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  min-height: 110px;
+  text-align: right;
+  overflow: hidden;
+}
+
+.expression {
+  color: #94a3b8;
+  font-size: 18px;
+  min-height: 28px;
+  overflow-wrap: anywhere;
+}
+
+.result {
+  color: #4ade80;
+  font-size: 32px;
+  font-weight: bold;
+  margin-top: 10px;
+  overflow-wrap: anywhere;
+}
+
+.button-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 9px;
+}
+
+.button-grid button {
+  height: 53px;
+  border: none;
+  border-radius: 10px;
+  background: #334155;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.button-grid button:hover {
+  background: #475569;
+  transform: translateY(-2px);
+}
+
+.button-grid button:active {
+  transform: scale(0.95);
+}
+
+.button-grid .scientific {
+  background: #475569;
+  color: #93c5fd;
+}
+
+.button-grid .operator {
+  background: #2563eb;
+  color: white;
+}
+
+.button-grid .clear {
+  background: #dc2626;
+  color: white;
+}
+
+.button-grid .equal {
+  background: #16a34a;
+  color: white;
+}
+
+@media (max-width: 400px) {
+  .calculator {
+    padding: 13px;
+  }
+
+  .button-grid {
+    gap: 6px;
+  }
+
+  .button-grid button {
+    height: 48px;
+    font-size: 14px;
+  }
+
+  .header h2 {
+    font-size: 17px;
+  }
+}
